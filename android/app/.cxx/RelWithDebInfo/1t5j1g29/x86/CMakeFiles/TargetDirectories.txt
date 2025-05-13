@@ -1,0 +1,2 @@
+D:/Usman/rental_sphere/android/app/.cxx/RelWithDebInfo/1t5j1g29/x86/CMakeFiles/edit_cache.dir
+D:/Usman/rental_sphere/android/app/.cxx/RelWithDebInfo/1t5j1g29/x86/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,2 @@
+D:/Usman/rental_sphere/android/app/.cxx/Debug/4i263v11/x86_64/CMakeFiles/edit_cache.dir
+D:/Usman/rental_sphere/android/app/.cxx/Debug/4i263v11/x86_64/CMakeFiles/rebuild_cache.dir
